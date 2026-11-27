@@ -136,14 +136,10 @@ return {
       },
       {
         "<leader>du",
-        "<cmd>DapViewOpen<cr>",
-        desc = "Open DAP View",
+        "<cmd>DapViewToggle<cr>",
+        desc = "Toggle DAP View",
       },
-      {
-        "<leader>dU",
-        "<cmd>DapViewClose<cr>",
-        desc = "Close DAP View",
-      },
+,
     },
   },
 }
